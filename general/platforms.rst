@@ -283,6 +283,11 @@ please refer to the file MAINTAINERS_ for contact details for various platforms.
      - Yes
      - Yes
 
+   * - `Allwinner T113-S3 <https://linux-sunxi.org/T113-S3>`_
+     - ``PLATFORM=sunxi-sun8i_t113``
+     - Yes
+     - Yes
+
    * - `Texas Instruments AM65x <http://www.ti.com/processors/sitara-arm/am6x-cortex-a53-r5/overview.html>`_
      - ``PLATFORM=k3-am65x``
      - Yes

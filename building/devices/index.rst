@@ -7,6 +7,7 @@ Device specific information
 .. toctree::
     :maxdepth: 1
 
+    allwinner_t113
     versal
     versal2
     devbox
