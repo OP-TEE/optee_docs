@@ -9,7 +9,6 @@ Architecture
    aslr
    stack_canaries
    device_tree
-   device_tree_bindings/index
    file_structure
    globalplatform_api
    libraries
