@@ -134,6 +134,14 @@ against embedded DTB.
 
 .. _optee_specific_bindings:
 
-OP-TEE Specific Bindings
+OP-TEE Device Tree Bindings
 ***************************
-:ref:`google_widevine_bindings`
+OP-TEE hosts its own set of device tree bindings in the directory
+``core/devicetree/bindings``. These OP-TEE specific bindings complement the
+`dt-schema`_ core schema and the Linux kernel bindings. They are validated with
+the same dt-schema tool suite, using the ``dt_binding_check`` and ``dtbs_check``
+make targets. The bindings follow the same folder architecture as the Linux
+kernel ones. In case of conflict between files, the OP-TEE bindings take
+precedence.
+
+.. _dt-schema: https://github.com/devicetree-org/dt-schema
